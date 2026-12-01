@@ -26,8 +26,3 @@ Continuously improving my analytical and technical skills while exploring practi
 ### 🌐 Connect with Me
 - [LinkedIn](https://www.linkedin.com/in/pratikmahajan04/)
 - [Portfolio](https://pratik-mahajan.jimdosite.com/)
-
-### 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pratikmahajan&show_icons=true&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pratikmahajan&layout=compact&theme=radical)
